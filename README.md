@@ -29,6 +29,15 @@ busca, carrinho, checkout com validação, cupom e confirmação de pedido.
 
 ![Testes](https://github.com/adalissonborges/loja-teste-e2e/actions/workflows/testes.yml/badge.svg)
 
+### [api-publica-qa](https://github.com/adalissonborges/api-publica-qa)
+Testes automatizados contra **APIs públicas reais** (ViaCEP e JSONPlaceholder)
+com pytest: 8 cenários cobrindo contrato, erros e comportamento inesperado —
+CEP inexistente retornando 200 com erro no corpo, CEP malformado retornando
+400 em HTML e um POST que não persiste. Documentação no padrão de demanda
+(história, critérios de aceite, casos de teste e relatório). CI a cada push.
+
+![Testes](https://github.com/adalissonborges/api-publica-qa/actions/workflows/testes.yml/badge.svg)
+
 ## Stack
 
 `Python` · `pytest` · `Playwright` · `Postman` · `Git/GitHub Actions` ·
